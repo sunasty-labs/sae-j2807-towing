@@ -7,7 +7,7 @@
   "homepage": "https://payloadscale.com/",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/bsulyan/sae-j2807-towing.git"
+    "url": "git+https://github.com/sunasty-labs/sae-j2807-towing.git"
   },
   "keywords": [
     "sae-j2807",
