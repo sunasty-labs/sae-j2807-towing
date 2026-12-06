@@ -1,0 +1,48 @@
+{
+  "name": "sae-j2807-towing",
+  "version": "1.0.0",
+  "description": "Zero-dependency TypeScript calculations for FMVSS 110 payload margin, tongue/pin weight percentage, 3-pass CAT Scale axle distribution, and SAE J2807 FALR.",
+  "license": "MIT",
+  "author": "Ulysan <contact@payloadscale.com>",
+  "homepage": "https://payloadscale.com/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bsulyan/sae-j2807-towing.git"
+  },
+  "keywords": [
+    "sae-j2807",
+    "fmvss-110",
+    "towing",
+    "payload",
+    "cat-scale",
+    "falr",
+    "tongue-weight",
+    "wdh",
+    "typescript"
+  ],
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "coverage": "vitest run --coverage"
+  },
+  "devDependencies": {
+    "@vitest/coverage-v8": "^3.2.0",
+    "typescript": "^5.8.0",
+    "vitest": "^3.2.0"
+  }
+}
